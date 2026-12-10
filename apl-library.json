@@ -3,7 +3,7 @@
  "package": "geocoder",
  "version": "1.0.0",
  "title": "مكتبة geocoder للغة APL",
- "description": "مكتبة geocoder للغة APL. كلمات عربية للغة APL تلف حزمة geocoder.",
+ "description": "تحويل العناوين إلى إحداثيات بأسماء عربية: استعلامات متعددة النتائج وإضافتها.",
  "entry": "geocoder_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
